@@ -10,9 +10,8 @@ add the following the json config file
     "server": {
       "command": "uvx",
       "args": [
-        "--directory",
-        "C:\\Users\\u.vyas\\Documents\\mcp-build-chess\\",
-        "run",
+        "--from",
+        "git+https://github.com/uttpesh-vyas/mcp-build-chess.git",
         "chess"
       ]
     }
